@@ -346,6 +346,7 @@ https://leetcode.com/u/ojashwanidubey/
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0085-maximal-rectangle](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0085-maximal-rectangle) |
 | [0880-decoded-string-at-index](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0880-decoded-string-at-index) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -432,6 +433,7 @@ https://leetcode.com/u/ojashwanidubey/
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
+| [0020-valid-parentheses](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0044-wildcard-matching](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0044-wildcard-matching) |
 | [0072-edit-distance](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0076-minimum-window-substring) |
@@ -931,6 +933,7 @@ https://leetcode.com/u/ojashwanidubey/
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
