@@ -331,6 +331,7 @@ https://leetcode.com/u/ojashwanidubey/
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0200-number-of-islands) |
+| [0301-remove-invalid-parentheses](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0733-flood-fill) |
@@ -379,6 +380,7 @@ https://leetcode.com/u/ojashwanidubey/
 | [0022-generate-parentheses](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0047-permutations-ii](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0047-permutations-ii) |
 | [0090-subsets-ii](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0090-subsets-ii) |
+| [0301-remove-invalid-parentheses](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0301-remove-invalid-parentheses) |
 | [0494-target-sum](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0494-target-sum) |
 | [1079-letter-tile-possibilities](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/1079-letter-tile-possibilities) |
 | [1096-brace-expansion-ii](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
@@ -449,6 +451,7 @@ https://leetcode.com/u/ojashwanidubey/
 | [0115-distinct-subsequences](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0115-distinct-subsequences) |
 | [0132-palindrome-partitioning-ii](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0139-word-break) |
+| [0301-remove-invalid-parentheses](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0301-remove-invalid-parentheses) |
 | [0392-is-subsequence](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0392-is-subsequence) |
 | [0409-longest-palindrome](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0424-longest-repeating-character-replacement) |
