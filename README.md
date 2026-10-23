@@ -158,6 +158,7 @@ https://leetcode.com/u/ojashwanidubey/
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3011-find-if-array-can-be-sorted](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/3011-find-if-array-can-be-sorted) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -774,6 +775,7 @@ https://leetcode.com/u/ojashwanidubey/
 | [2333-minimum-sum-of-squared-difference](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3011-find-if-array-can-be-sorted](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/3011-find-if-array-can-be-sorted) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/3517-smallest-palindromic-rearrangement-i) |
@@ -964,6 +966,7 @@ https://leetcode.com/u/ojashwanidubey/
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1720-decode-xored-array](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/1720-decode-xored-array) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3011-find-if-array-can-be-sorted](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/3011-find-if-array-can-be-sorted) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/3514-number-of-unique-xor-triplets-ii) |
