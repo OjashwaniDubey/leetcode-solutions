@@ -347,6 +347,7 @@ https://leetcode.com/u/ojashwanidubey/
 | [0070-climbing-stairs](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0268-missing-number) |
 | [0313-super-ugly-number](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0313-super-ugly-number) |
+| [0319-bulb-switcher](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0368-largest-divisible-subset) |
 | [0400-nth-digit](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0400-nth-digit) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -1256,4 +1257,8 @@ https://leetcode.com/u/ojashwanidubey/
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/OjashwaniDubey/leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
