@@ -8,6 +8,7 @@ public:
 
         vector<int> f(1 << n, -1);
         f[0] = 0;
+
         for (int s = 0; s < (1 << n); ++s) {
             if (f[s] == -1) {
                 continue;
@@ -21,6 +22,7 @@ public:
                 f[t] = max(f[t], f[s] + pos * score[v]);
             }
         }
+
         return f.back();
     }
 };
